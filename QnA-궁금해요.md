@@ -100,3 +100,15 @@ vtk-m을 통해 많은 코어와 GPU에서 세부적인 병렬성을 구현합�
 3D 데이터의 특정 평면에 대한 횡단 이미지를 생성할 수 있습니다.
 3D 모델이나 복잡한 데이터를 간편하게 2D로 표현하고 시각화합니다.
 
+## ❓ ITK - Insight Segmentation and Registration Toolkit
+
+ITK는 "Insight Segmentation and Registration Toolkit"의 약자로, 의료 영상 처리 및 분석을 위해 개발된 오픈소스 도구 모음입니다.
+ITK는 C++로 개발되었으며, ITK.js는 이를 웹 환경에서 JavaScript로 사용할 수 있도록 변환한 버전입니다. 
+ITK.js는 Emscripten을 사용하여 C++ 코드를 JavaScript로 변환하고, 
+WebGL을 사용하여 웹 브라우저에서 이미지 처리를 수행할 수 있도록 합니다.
+
+ITK.js를 사용하면 웹 애플리케이션에서 다양한 이미지 처리 작업을 수행할 수 있습니다. 
+예를 들어, 영상 세그멘테이션, 레지스트레이션, 필터링, 재구성 등의 작업을 지원합니다. 
+ITK.js는 강력한 알고리즘과 이미지 처리 기능을 제공하여 의료, 과학, 컴퓨터 비전 등 다양한 분야에서 사용될 수 있습니다.
+
+ITK.js는 JavaScript에서 DICOM 파일을 읽고 쓰는 기능도 제공하므로 의료 영상 데이터의 처리와 시각화에 유용하게 사용될 수 있습니다.
