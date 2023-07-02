@@ -7,3 +7,5 @@ Welcome to the dicom-viewer wiki!
 [2.A. Features 살펴보기](https://github.com/dusunax/dicom-viewer/wiki/2.A.-Features-살펴보기)
 
 [2.B. 튜토리얼 살펴보기](https://github.com/dusunax/dicom-viewer/wiki/2.B-튜토리얼-살펴보기)
+
+[QnA 궁금해요](https://github.com/dusunax/dicom-and-three-js-viewer/wiki/QnA-%EA%B6%81%EA%B8%88%ED%95%B4%EC%9A%94)
